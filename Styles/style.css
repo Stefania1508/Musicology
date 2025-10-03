@@ -1,0 +1,282 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p{
+    color: white;
+    font-family: montserrat, sans-serif;
+}   
+
+h1,h2{
+    font-family: oswald, sans-serif;
+    color: white;
+}
+.encabezado{
+    background: #1c1c1c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+
+.inicio{
+    background: url(../assets/images/background.png) center/cover no-repeat;
+    height: 75vh;
+    display: flex;
+    align-items: end;
+    padding:100px;
+}
+
+.titulo{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  
+}
+
+.titulo h1{
+    font-size: 6rem;
+    color: white;
+    font-family: montserrat, sans-serif;
+    font-weight: 400;
+}
+
+.titulo p{
+    width: 600px;
+    font-size: 1.6rem;
+}
+
+.titulo button{
+    margin-top: 20px;
+    padding: 10px 60px;
+    font-size: 1.2rem;
+    border: none;
+    background: #ff6309;
+    color: white;
+    border-radius: 5px;
+}
+
+.naranja {
+    background: #ff6309;  
+}
+
+.til h1{
+    font-size: 3rem;
+    padding: 20px 0;
+    text-align: center;
+}
+.til p{
+    width: 800px;
+    margin: auto;
+    text-align: center;
+    font-size: 1.6rem;
+}
+
+.targetas{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 80px 0;
+}
+
+.pricing{
+    width: 372px;
+    background: #1c1c1c;
+    text-align: center;
+}
+.pricing p {
+    font-size: 1.2rem;
+    margin: 20px;
+}
+
+.pricing h2 {
+    margin-top: 20px;
+}
+
+.gris{
+    background: #1c1c1c;
+}
+
+.gris .targetas .pricing{
+    background-color: #ff6309;
+    padding: 70px 0px 20px 0px;
+}
+
+.gris button{
+    background: #1c1c1c;
+    color: white;
+    padding: 10px 120px;
+    font-family: oswald, sans-serif;
+    font-size: 1.2rem;
+}
+
+.gris .pricing h2 {
+    margin-top: 45px;
+}
+
+footer{
+    background: #ff6309;
+    text-align: center;
+    padding: 30px;
+} 
+
+@media (max-width: 1279px){
+
+    .titulo h1 {
+        font-size: 4rem;
+    }
+
+    .titulo p {
+        width: 400px;
+        font-size: 1.2rem;
+    }
+
+    .titulo button {
+        padding: 10px 50px;
+        font-size: 1.1rem;
+    }
+
+    .pricing {
+        width: 282px;
+    }
+
+    .naranja .pricing img{
+        width: 282px;
+    }
+
+    .gris button {
+        padding: 10px 100px;
+    }
+}    
+
+@media (max-width: 920px){
+    .inicio {
+        height: 65vh;
+        padding: 70px;
+    }
+
+    .pricing {
+        width: 220px;
+    }
+
+    .naranja .pricing img{
+        width: 220px;
+    }
+
+    .pricing p {
+        font-size: 1rem;
+    }
+    .til p {
+        width: 700px;
+    }
+
+    .gris .pricing h2 {
+        margin-top: 30px;
+    }
+
+    .gris .targetas .pricing {
+        padding: 40px 0px 20px 0px;
+    }
+
+    .gris .targetas .pricing img{
+        width: 100px;
+    }
+
+    .gris button {
+        padding: 8px 65px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width:768px){
+
+    .inicio {
+        height: 45vh;
+        padding: 30px;
+    }
+
+    .titulo h1 {
+        font-size: 3rem;
+    }
+
+    .titulo p {
+        width: 390px;
+        font-size: 1rem;
+    }
+
+    .titulo button {
+        padding: 10px 30px;
+        font-size: 1rem;
+    }
+
+    .til h1 {
+        font-size: 2.5rem;
+    }
+
+    .til p {       
+        width: 400px;
+        font-size: 1.2rem;
+    }
+
+    .targetas {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .pricing {
+        width: 320px;
+    }
+
+    .naranja .pricing img{
+        width: 320px;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .inicio {
+        height: 35vh;
+        padding: 15px;
+    }
+
+    .titulo h1 {
+        font-size: 2.2rem;
+    }
+
+    .titulo p {
+        width: 300px;
+        font-size: 0.8rem;
+    }
+
+    .titulo button {
+        padding: 10px 20px;
+        font-size: 0.8rem;
+        margin-top: 15px;
+    }
+
+    .til h1 {
+        font-size: 2rem;
+    }
+
+    .til p {
+        width: 300px;
+        font-size: 1rem;
+    }
+
+    .targetas {
+        padding: 60px 0;
+    }
+
+    .pricing {
+        width: 280px;
+    }
+
+    .naranja .pricing img{
+        width: 280px;
+    }
+
+}
